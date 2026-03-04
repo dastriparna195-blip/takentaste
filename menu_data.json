@@ -1,0 +1,83 @@
+[
+  {
+    "category": "Veg Menu",
+    "items": [
+      { "name": "Veg Fried Rice", "price": 80, "special": false },
+      { "name": "Veg Schezwan Rice", "price": 90, "special": false },
+      { "name": "Veg Fried Rice with Paneer", "price": 100, "special": false },
+      { "name": "Veg Hakka Chowmein", "price": 80, "special": false },
+      { "name": "Veg Hakka Chowmein with Gravy", "price": 90, "special": false },
+      { "name": "Veg Schezwan Chowmein", "price": 90, "special": false },
+      { "name": "Veg Schezwan Chowmein with Gravy", "price": 100, "special": false },
+      { "name": "Veg Hakka Chowmein with Paneer", "price": 110, "special": false },
+      { "name": "Veg Momo (8 pcs)", "price": 80, "special": false },
+      { "name": "Veg Pan Fried Momo (5 pcs)", "price": 100, "special": false }
+    ]
+  },
+  {
+    "category": "Veg Starters",
+    "items": [
+      { "name": "Paneer Chilli", "price": 130, "special": false },
+      { "name": "Paneer Manchurian", "price": 140, "special": false },
+      { "name": "Chilli Mushroom", "price": 130, "special": false },
+      { "name": "Gobi Manchurian", "price": 120, "special": false },
+      { "name": "Veg Pakora (8 pcs)", "price": 120, "special": false },
+      { "name": "Paneer Pakora (6 pcs)", "price": 150, "special": false },
+      { "name": "Potato Crispy", "price": 120, "special": false }
+    ]
+  },
+  {
+    "category": "Indian",
+    "items": [
+      { "name": "Jeera Rice", "price": 80, "special": false },
+      { "name": "Veg Pulao", "price": 120, "special": false },
+      { "name": "Kashmiri Pulao", "price": 130, "special": false },
+      { "name": "Paneer Butter Masala", "price": 150, "special": true },
+      { "name": "Paneer Do Pyaza", "price": 140, "special": false },
+      { "name": "Mix Veg Thali", "price": 140, "special": false },
+      { "name": "Kashmiri Aloodum", "price": 100, "special": false },
+      { "name": "Aloo Matar Paneer", "price": 110, "special": false },
+      { "name": "Paneer Kasa", "price": 140, "special": false },
+      { "name": "Matar Paneer", "price": 140, "special": false }
+    ]
+  },
+  {
+    "category": "Non-Veg Starters",
+    "items": [
+      { "name": "Chicken Lollipop", "price": 140, "special": false },
+      { "name": "Crispy Chicken", "price": 140, "special": false },
+      { "name": "Crispy Chicken with Honey Sauce", "price": 160, "special": false },
+      { "name": "Chicken 65", "price": 140, "special": false },
+      { "name": "Red Pepper Chicken", "price": 150, "special": false },
+      { "name": "Garlic Chicken", "price": 150, "special": false },
+      { "name": "Pan Fried Chicken", "price": 150, "special": false }
+    ]
+  },
+  {
+    "category": "Biryani",
+    "items": [
+      { "name": "Chicken Biryani", "price": 130, "special": true },
+      { "name": "Mutton Biryani", "price": 160, "special": false },
+      { "name": "Special Mutton Biryani", "price": 180, "special": true }
+    ]
+  },
+  {
+    "category": "Momo",
+    "items": [
+      { "name": "Chicken Momo (8 pcs)", "price": 90, "special": false },
+      { "name": "Chicken Fried Momo (5 pcs)", "price": 90, "special": false },
+      { "name": "Pan Fried Momo", "price": 100, "special": false }
+    ]
+  },
+  {
+    "category": "Fish Items",
+    "items": [
+      { "name": "Chilli Fish (8 pcs)", "price": 140, "special": false },
+      { "name": "Fish Manchurian", "price": 140, "special": false },
+      { "name": "Garlic Fish", "price": 150, "special": false },
+      { "name": "Sezwan Fish", "price": 150, "special": false },
+      { "name": "Sweet & Sour Fish", "price": 170, "special": false },
+      { "name": "Ginger Fish", "price": 170, "special": false }
+    ]
+  }
+]
